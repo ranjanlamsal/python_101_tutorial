@@ -6,11 +6,14 @@ Welcome! This course assumes you have **never programmed before** — not even a
 
 This repository is the single home for everything in the course: notes, runnable example programs, and practice exercises.
 
+**Course repository:** <https://github.com/ranjanlamsal/python_101_tutorial>. **Fork it** to get your own copy, and follow the class routine in [Chapter 3.4](./chapter-03-git-and-github/04-class-routine.md) to pull new content and save your work every class.
+
 ## Start here
 
 1. Read the **[Syllabus](./SYLLABUS.md)** — what we'll learn and how the course works (one-page PDF: [`Python_101_Syllabus.pdf`](./Python_101_Syllabus.pdf)).
 2. Read **[Chapter 1 — How Computers & Programs Work](./chapter-01-introduction/README.md)**.
 3. Follow **[Chapter 2 — Setting Up Your Tools](./chapter-02-setting-up-tools/README.md)** to install Python, VS Code and Git on your laptop. The step-by-step **installation guide** is also available as a PDF: [`installation_guide.pdf`](./chapter-02-setting-up-tools/installation_guide.pdf).
+4. Learn **[Chapter 3 — Git & GitHub](./chapter-03-git-and-github/README.md)** to save your work and put it online.
 
 ## How this repository is organized
 
@@ -49,4 +52,5 @@ The course is organized by **chapter (topic)**, not by class date. Some chapters
 
 - [x] Chapter 1 — How Computers & Programs Work
 - [x] Chapter 2 — Setting Up Your Tools
-- [ ] Chapter 3 onwards — coming as the course progresses
+- [x] Chapter 3 — Git & GitHub
+- [ ] Chapter 4 onwards — coming as the course progresses

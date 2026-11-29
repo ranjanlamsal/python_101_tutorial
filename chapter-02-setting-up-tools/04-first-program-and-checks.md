@@ -143,4 +143,4 @@ You'll use the terminal throughout the course. These are enough for now:
 
 ---
 
-🎉 **Done!** Your laptop is now a programmer's laptop. In Chapter 3 we save this folder's history with Git and put it on GitHub. Real Python starts in Chapter 4.
+🎉 **Done!** Your laptop is now a programmer's laptop. In [Chapter 3](../chapter-03-git-and-github/README.md) we save this folder's history with Git and put it on GitHub. Real Python starts in Chapter 4.
